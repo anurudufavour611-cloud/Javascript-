@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Student Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">        
+        <h1 id="mainHeading">Daily Student Tracker </h1>
+
+        <p id="motivationText">
+            Every hour you focus puts you ahead of where you were yesterday
+            <br><br> complete your tasks for today!
+        </p>
+
+        <!-- Name Input -->
+        <input type="text" id="username" placeholder="Enter your name">
+        <button onclick="displayName()">Save Name</button>
+
+        <h3 id="greeting"></h3>
+
+        <ul id="taskList">
+            <li>Study HTML & CSS</li>
+            <li>Practice JavaScript</li>
+            <li>Complete Assignment</li>
+        </ul>
+
+        <!-- Add Task -->
+        <input type="text" id="newTask" placeholder="Add new task">
+        <button onclick="addTask()">Add Task</button>
+
+        <div class="buttons">
+            <button onclick="changeHeading()">Practice Questions</button>
+            <button onclick="showMotivation()">Set Reminder</button>
+            <button onclick="confirmTasks()">View Progress</button>
+             <button onclick="changeHeading()">Edit/Delete Task</button>
+              <button onclick="changeHeading()">Take a Break</button>
+               <button onclick="changeHeading()">Track Time Spent on Task</button>
+                <button onclick="changeHeading()">Mark as Completed</button>
+                 <button onclick="changeHeading()">Set Task Priority</button>
+                  <button onclick="changeHeading()">Read Chapter</button>
+                   <button onclick="changeHeading()">Learn More...</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container Card */
+.container {
+    background: rgb(43, 1, 1);
+    padding: 50px;
+    border-radius: 10px;
+    width: 350px;
+    text-align:center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h1 {
+    color: #580a0a;
+}
+
+/* Paragraph */
+p {
+    color: #a1860d;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 80%;
+}
+
+/* Task List */
+ul {
+    text-align: left;
+    margin: 15px 0;
+    color: #a1860d;
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    background-color: #743008;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: #743008;
+}
